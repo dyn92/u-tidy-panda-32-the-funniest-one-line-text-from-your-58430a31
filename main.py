@@ -13,6 +13,7 @@ ENTRY = (
 
 
 def main():
+    # Gate guard: one line, 114 of 139 characters, never only whitespace.
     assert "\n" not in ENTRY and 1 <= len(ENTRY) <= 139 and ENTRY.strip()
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
     os.makedirs(out_dir, exist_ok=True)
